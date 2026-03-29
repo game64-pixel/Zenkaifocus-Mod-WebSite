@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>New Super Zenkai Bros Wii – Version Finale (Monde 1)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: #031a3a;
+      color: #e8f2ff;
+      line-height: 1.7;
+    }
+
+    /* HEADER */
+    header {
+      background: linear-gradient(135deg, #0a4ea3, #0b72d9);
+      padding: 40px 16px;
+      text-align: center;
+      border-bottom: 3px solid #0f2b5c;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.35);
+    }
+
+    header img {
+      max-width: 420px;
+      width: 90%;
+      height: auto;
+      margin-bottom: 12px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.95;
+    }
+
+    /* MAIN */
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 16px;
+    }
+
+    section {
+      background: rgba(4, 33, 82, 0.92);
+      border: 1px solid #0f3f7a;
+      border-radius: 14px;
+      padding: 26px;
+      margin-bottom: 26px;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+    }
+
+    section h2 {
+      font-size: 1.6rem;
+      margin-bottom: 14px;
+      color: #a7ddff;
+      border-left: 4px solid #2ea3ff;
+      padding-left: 12px;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      background: rgba(10, 114, 217, 0.25);
+      border: 1px solid #2ea3ff;
+      margin-right: 6px;
+      margin-top: 6px;
+    }
+
+    /* BUTTONS */
+    .btn {
+      display: inline-block;
+      padding: 14px 26px;
+      border-radius: 999px;
+      background: #2ea3ff;
+      color: #021b3a;
+      font-weight: 700;
+      text-transform: uppercase;
+      border: none;
+      cursor: pointer;
+      margin-top: 14px;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
+      transition: 0.2s;
+    }
+
+    .btn:hover {
+      background: #5bb9ff;
+    }
+
+    .btn-secondary {
+      background: #0b4a8f;
+      color: #d8ecff;
+      border: 1px solid #2ea3ff;
+    }
+
+    .btn-secondary:hover {
+      background: #0f63c2;
+    }
+
+    .btn-discord {
+      background: #5865F2;
+      color: white;
+    }
+
+    .btn-discord:hover {
+      background: #6f78ff;
+    }
+
+    /* GALLERY */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 10px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.25s;
+      border: 2px solid #2ea3ff;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.03);
+      box-shadow: 0 0 12px #2ea3ff;
+    }
+
+    /* IMAGE VIEWER */
+    #img-viewer {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.85);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+    }
+
+    #img-viewer img {
+      max-width: 90%;
+      max-height: 90%;
+      border-radius: 12px;
+      border: 3px solid #2ea3ff;
+      box-shadow: 0 0 20px #2ea3ff;
+    }
+
+    #close-btn {
+      position: fixed;
+      top: 20px;
+      right: 30px;
+      font-size: 2.4rem;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    #close-btn:hover {
+      color: #ff4d4d;
+    }
+
+    /* FLOATING BUTTONS */
+    .floating-container {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      z-index: 99999;
+    }
+
+    .floating-container .btn {
+      width: 180px;
+      text-align: center;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 22px;
+      background: #020f26;
+      border-top: 1px solid #0f2b5c;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER AVEC LOGO -->
+  <header>
+    <img src="logo.png" alt="Logo New Super Zenkai Bros Wii">
+    <p>Version finale du Monde 1 – Mod fun sans histoire</p>
+  </header>
+
+  <main>
+
+    <!-- Présentation -->
+    <section>
+      <h2>À propos du mod</h2>
+
+      <p><strong>🎮 Projet : New Super Zenkai Bros – Bêta Monde 1</strong><br>
+      Début du projet : 2 janvier 2026<br>
+      Plateformes : Dolphin ou mode Wii</p>
+
+      <h3 style="margin-top:14px; margin-bottom:6px; font-size:1.05rem; color:#d4e9ff;">📝 À propos de cette version</h3>
+      <p>
+        Voici la version bêta de New Super Zenkai Bros, avec le Monde 1 entièrement terminé et nommé.  
+        Tous les niveaux sont jouables et débloqués dès le départ, et toutes les grosses pièces sont accessibles en solo.
+      </p>
+      <p>
+        Ce mod a été créé pour s’amuser et profiter de niveaux bonus, avec un style chill et fun,  
+        pas basé sur le style kaizo. Le jeu peut se jouer en solo, et le multijoueur est également possible pour encore plus de plaisir.
+      </p>
+      <p>
+        Chaque niveau a été testé pour que toutes les grosses pièces puissent être récupérées, que ce soit en solo ou à plusieurs.  
+        Quelques ajustements esthétiques et de l’interface sont encore prévus pour rendre le jeu plus agréable visuellement.
+      </p>
+
+      <h3 style="margin-top:14px; margin-bottom:6px; font-size:1.05rem; color:#d4e9ff;">🎯 Objectifs de la bêta</h3>
+      <ul style="margin-left:18px; margin-top:4px;">
+        <li>Tester tous les niveaux du Monde 1, qui sont déjà débloqués.</li>
+        <li>Recevoir des retours pour améliorer le jeu, notamment l’interface, l’esthétique et le plaisir général.</li>
+        <li>Préparer la version finale où les niveaux se débloqueront un par un après chaque succès.</li>
+        <li>Aider à créer un trailer pour présenter le mod.</li>
+      </ul>
+
+      <h3 style="margin-top:14px; margin-bottom:6px; font-size:1.05rem; color:#d4e9ff;">✅ Ce qui reste à faire</h3>
+      <ul style="margin-left:18px; margin-top:4px;">
+        <li>Ajuster l’interface et les couleurs pour une expérience visuelle optimale.</li>
+        <li>Ajouter le système de déblocage progressif des niveaux.</li>
+        <li>Créer un trailer pour le mod.</li>
+        <li>Ajouter éventuellement Peach et Daisy ou Wario et Waluigi comme personnages jouables.</li>
+        <li>Corriger les bugs mineurs et ajuster certains niveaux si nécessaire.</li>
+      </ul>
+
+      <h3 style="margin-top:14px; margin-bottom:6px; font-size:1.05rem; color:#d4e9ff;">🙌 Recherche de collaborateurs</h3>
+      <p>Nous cherchons des personnes motivées pour rejoindre le projet :</p>
+      <ul style="margin-left:18px; margin-top:4px;">
+        <li>Créateurs de niveaux / moddeurs</li>
+        <li>Graphistes / designers</li>
+        <li>Programmeurs / développeurs</li>
+        <li>Musiciens / compositeurs</li>
+        <li>Testeurs / bêta-testeurs</li>
+        <li>Concepteurs / développeurs web</li>
+        <li>Gestionnaires de communauté / modérateurs Discord</li>
+        <li>Créateurs de personnages et sprites personnalisés</li>
+        <li>YouTubeurs / promoteurs pour faire connaître le projet</li>
+      </ul>
+
+      <div style="margin-top:12px;">
+        <span class="pill">Bêta Monde 1</span>
+        <span class="pill">Chill & fun</span>
+        <span class="pill">Solo & multi</span>
+      </div>
+    </section>
+
+<!-- Trailer -->
+<section style="text-align:center;">
+  <h2 style="color:#ff5c5c; margin-bottom:20px; font-size:1.8rem;">
+    🎬 Découvrez le Trailer Officiel
+  </h2>
+
+  <div style="display:flex; justify-content:center; padding:20px;">
+    <div style="
+      background:#021a3a;
+      padding:18px;
+      border-radius:14px;
+      border:2px solid #2ea3ff;
+      box-shadow:0 0 18px rgba(0,0,0,0.45);
+      max-width:650px;
+      width:100%;
+    ">
+      <a href="https://www.youtube.com/watch?v=053-bbvJmz0" target="_blank" style="display:block; position:relative; border-radius:10px; overflow:hidden;">
+        <img 
+          src="https://img.youtube.com/vi/053-bbvJmz0/maxresdefault.jpg"
+          alt="Trailer New Super Zenkai Bros Wii"
+          style="width:100%; display:block; border-radius:10px;"
+        >
+        <!-- Bouton Play -->
+        <div style="
+          position:absolute; top:50%; left:50%;
+          transform:translate(-50%,-50%);
+          background:rgba(0,0,0,0.7);
+          border-radius:50%;
+          width:70px; height:70px;
+          display:flex; align-items:center; justify-content:center;
+        ">
+          <svg viewBox="0 0 24 24" width="36" height="36" fill="white">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </div>
+      </a>
+      <p style="margin-top:10px; font-size:0.9rem; color:#a7ddff;">
+        Regarder sur <strong>YouTube</strong>
+      </p>
+    </div>
+  </div>
+
+  <p style="margin-top:14px; font-size:0.95rem; opacity:0.85;">
+    Voir plus de vidéos sur la chaîne YouTube.
+  </p>
+</section>
+
+
+    <!-- Preview -->
+    <section>
+      <h2>Preview du mod</h2>
+      <p>Voici quelques images du mod :</p>
+
+      <div class="gallery">
+        <img src="screen1.png" onclick="openImg(this.src)">
+        <img src="screen2.png" onclick="openImg(this.src)">
+      </div>
+    </section>
+
+    <!-- Téléchargement -->
+    <section style="text-align:center;">
+      <h2>Télécharger le mod</h2>
+      <a href="https://mega.nz/file/DxpklJRJ#OGcO2j0j8HtnmFED1uVVWuQsP1fHr1dxRiSpQm3VZdg" target="_blank">
+        <button class="btn">Télécharger le mod</button>
+      </a>
+    </section>
+
+    <!-- Crédits -->
+    <section>
+      <h2>Crédits</h2>
+      <ul>
+        <li><strong>zenkaifocus :</strong> Créateur du mod</li>
+        <li><strong>game64bros :</strong> Co-créateur</li>
+        <li><strong>RedStoneMatt :</strong> Traduction FR</li>
+        <li><strong>Rimea :</strong> Logo</li>
+        <li><strong>LucasD10 :</strong> Icônes</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    Site fan non officiel pour présenter le mod <strong>New Super Zenkai Bros Wii</strong>.
+  </footer>
+
+  <!-- Viewer -->
+  <div id="img-viewer">
+    <span id="close-btn" onclick="closeImg()">×</span>
+    <img id="viewer-img" src="">
+  </div>
+
+  <!-- Boutons flottants -->
+  <div class="floating-container">
+    <a href="https://www.youtube.com/@Zenkai_solo" target="_blank">
+      <button class="btn-secondary btn">Ma chaîne YouTube</button>
+    </a>
+
+    <a href="https://discord.gg/99eyczUa6t" target="_blank">
+      <button class="btn btn-discord">Discord</button>
+    </a>
+  </div>
+
+  <script>
+    function openImg(src) {
+      document.getElementById("viewer-img").src = src;
+      document.getElementById("img-viewer").style.display = "flex";
+    }
+
+    function closeImg() {
+      document.getElementById("img-viewer").style.display = "none";
+    }
+  </script>
+
+</body>
+</html>
